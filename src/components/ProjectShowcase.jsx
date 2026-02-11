@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 export default function ProjectShowcase() {
   const projects = [
-    { title: "Ai Chat", tech: ["React", "Node"], color: "bg-blue-600" },
+    { title: "Ai chat", tech: ["React", "Node"], color: "bg-blue-600" },
     { title: "FinTech App", tech: ["Next.js", "Tailwind"], color: "bg-purple-600" },
     { title: "Portfolio V2", tech: ["Framer", "Vite"], color: "bg-rose-600" },
     { title: "Portfolio V2", tech: ["Framer", "Vite"], color: "bg-rose-600" },
